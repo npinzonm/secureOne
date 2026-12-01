@@ -1,5 +1,5 @@
 # Servicio de respaldos (REQ-RNF-08): misma versión mayor de PostgreSQL que la BD.
-FROM postgres:16-alpine
+FROM postgres:19-alpine
 RUN apk add --no-cache tzdata
 COPY backup.sh restore.sh /usr/local/bin/
 RUN chmod 755 /usr/local/bin/backup.sh /usr/local/bin/restore.sh
